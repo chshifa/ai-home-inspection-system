@@ -1,0 +1,11 @@
+backend/.env
+backend/inspection.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/generated_reports/*
+!backend/generated_reports/.gitkeep
+frontend/node_modules/
+frontend/dist/
+backend/__pycache__/
+**/__pycache__/
+.pytest_cache/
